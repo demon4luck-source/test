@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "fernandfable:tomato"
+    },
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "fernandfable:herb"
+    }
+  ],
+  "result": {
+    "id": "fernandfable:tomato_soup",
+    "count": 1
+  }
+}

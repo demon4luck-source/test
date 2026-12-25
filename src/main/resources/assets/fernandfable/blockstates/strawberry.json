@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "fernandfable:block/strawberry_0"
+    },
+    "age=1": {
+      "model": "fernandfable:block/strawberry_1"
+    },
+    "age=2": {
+      "model": "fernandfable:block/strawberry_2"
+    },
+    "age=3": {
+      "model": "fernandfable:block/strawberry_3"
+    },
+    "age=4": {
+      "model": "fernandfable:block/strawberry_4"
+    },
+    "age=5": {
+      "model": "fernandfable:block/strawberry_5"
+    },
+    "age=6": {
+      "model": "fernandfable:block/strawberry_6"
+    },
+    "age=7": {
+      "model": "fernandfable:block/strawberry_7"
+    }
+  }
+}

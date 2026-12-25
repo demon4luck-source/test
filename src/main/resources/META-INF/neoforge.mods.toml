@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="fernandfable"
+version="1.0.0"
+displayName="Fern & Fable"
+authors="Fern & Fable contributors"
+description="""A cozy homestead and exploration mod with crops, food, decor and a seasonal calendar."""
+
+[[dependencies.fernandfable]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,22)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.fernandfable]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"

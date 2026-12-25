@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "fernandfable:strawberry"
+    },
+    {
+      "item": "fernandfable:blueberry"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "id": "fernandfable:berry_jam",
+    "count": 1
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "TOL",
+    " B "
+  ],
+  "key": {
+    "C": {
+      "item": "fernandfable:cabbage"
+    },
+    "T": {
+      "item": "fernandfable:tomato"
+    },
+    "O": {
+      "item": "fernandfable:onion"
+    },
+    "L": {
+      "item": "fernandfable:lettuce"
+    },
+    "B": {
+      "item": "minecraft:bowl"
+    }
+  },
+  "result": {
+    "id": "fernandfable:vegetable_soup",
+    "count": 1
+  }
+}

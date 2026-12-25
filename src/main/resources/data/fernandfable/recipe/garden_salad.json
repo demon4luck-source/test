@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "fernandfable:lettuce"
+    },
+    {
+      "item": "fernandfable:tomato"
+    },
+    {
+      "item": "fernandfable:onion"
+    }
+  ],
+  "result": {
+    "id": "fernandfable:garden_salad",
+    "count": 1
+  }
+}
