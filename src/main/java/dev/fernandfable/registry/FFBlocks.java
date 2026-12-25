@@ -49,7 +49,7 @@ public final class FFBlocks {
 
     public static DeferredHolder<Block, CropBlock> crop(String id, Supplier<? extends net.minecraft.world.item.Item> seed) {
         DeferredHolder<Block, CropBlock> holder = BLOCKS.register(id, () -> new CropBlock(BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).noCollission().randomTicks().instabreak().sound(SoundType.CROP)) {
-            @Override protected net.minecraft.world.item.ItemLike getBaseSeedId() { return seed.get(); }
+            @Override protected net.minecraft.world.level.ItemLike getBaseSeedId() { return seed.get(); }
         });
         CROPS.put(id, holder);
         return holder;
